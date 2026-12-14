@@ -31,3 +31,7 @@ all NYC rentals.
 **Expectation:** partial pass-through, between 0 and 6%, more likely closer to 0
 based on previous studies using different methodologies.
 
+
+# Dataset
+Rentals → ZORI (Smoothed, Seasonally Adjusted): All Homes Plus Multifamily → ZIP Code
+

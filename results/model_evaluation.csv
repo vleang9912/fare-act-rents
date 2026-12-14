@@ -1,0 +1,4 @@
+model,train_RMSE,test_RMSE
+Synthetic control,0.14,0.38
+Lasso,0.1,0.56
+Naive (controls average),0.79,1.02
