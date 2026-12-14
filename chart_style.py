@@ -13,6 +13,8 @@ BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"     # highlight colours
 GRAY, LIGHT, SHADE = "#9e9e9e", "#d4d4d4", "#f2f2f2"     # comparison lines, placebo lines, shaded areas
 
 plt.rcParams.update({
+    "font.family": "sans-serif",
+    "font.sans-serif": ["Helvetica", "Helvetica Neue", "Arial", "DejaVu Sans"],   # first one found is used
     "figure.dpi": 110, "savefig.dpi": 200, "savefig.bbox": "tight", "figure.facecolor": "white",
     "font.size": 10, "axes.titlesize": 12, "axes.titleweight": "bold", "axes.titlelocation": "left",
     "axes.titlepad": 24, "axes.labelcolor": MUTED, "axes.labelsize": 9,
